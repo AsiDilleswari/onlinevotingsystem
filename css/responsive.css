@@ -1,0 +1,41 @@
+@media (max-width: 980px) {
+  .hero-grid,
+  .stats-grid,
+  .module-grid,
+  .grid-3,
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .dashboard-body {
+    flex-direction: column;
+  }
+  .sidebar {
+    width: 100%;
+    height: auto;
+    position: relative;
+  }
+}
+
+@media (max-width: 760px) {
+  .hero-grid,
+  .stats-grid,
+  .module-grid,
+  .grid-3,
+  .footer-grid,
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+  nav {
+    justify-content: flex-start;
+  }
+  .nav-wrapper, .topbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .main-content {
+    padding: 18px;
+  }
+  .auth-card {
+    padding: 20px;
+  }
+}
